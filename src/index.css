@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap');
+
+@theme {
+  /* Gold palette */
+  --color-gold-lightest: #fdf8ee;
+  --color-gold-light: #f5e6c0;
+  --color-gold-soft: #e8c97e;
+  --color-gold-main: #c9a84c;
+  --color-gold-deep: #a07830;
+  --color-gold-dark: #7a5a1e;
+  --color-cream: #f9f3e3;
+
+  /* Font families */
+  --font-great-vibes: 'Great Vibes', cursive;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+
+  /* Custom animations */
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-fade-up: fadeUp 0.8s ease both;
+  --animate-pulse-icon: pulseIcon 1.8s ease-in-out infinite;
+  --animate-close: fadeOutScale 0.68s ease forwards;
+}
+
+/* ── Keyframes ──────────────────────────────────────────── */
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseIcon {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+@keyframes fadeOutScale {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.08);
+    pointer-events: none;
+  }
+}
+
+/* ── Scrollbar ──────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9a84c;
+  border-radius: 4px;
+}

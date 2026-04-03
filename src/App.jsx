@@ -16,7 +16,7 @@ const WEDDING = {
     name: 'Kavinda',
     fullName: 'K. A. Kavinda Sandaruwan',
     role: 'Groom',
-    parents: 'Son of\nMr. & Mrs. Shalitha',
+    parents: 'Son of\nMr. & Mrs. Dahanayake',
     avatar: '🤵',
   },
   date: 'Saturday, May 24 · 2025',
